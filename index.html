@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AZHODL — hold on for dear life</title>
+<meta name="description" content="AZHODL — hold on for dear life. Arizona. Bitcoin. Hold.">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:title" content="AZHODL">
+<meta property="og:description" content="hold on for dear life">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --ink: #f2f3f5;
+    --dim: #8b9099;
+    --faint: #4a4f57;
+    --accent: #f7931a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { min-height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  .glow {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    background:
+      radial-gradient(ellipse 60% 45% at 50% 0%, rgba(247,147,26,0.16) 0%, rgba(247,147,26,0.04) 45%, transparent 75%),
+      radial-gradient(ellipse 40% 30% at 85% 85%, rgba(247,147,26,0.07) 0%, transparent 70%);
+  }
+  .grid {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0.35;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.028) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.028) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 20%, transparent 85%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 20%, transparent 85%);
+  }
+  main {
+    position: relative; z-index: 1;
+    min-height: 100vh; min-height: 100dvh;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center; padding: 2.5rem 1.5rem;
+  }
+  .mark {
+    font-size: clamp(2.4rem, 11vw, 6.4rem);
+    font-weight: 700; letter-spacing: 0.16em;
+    line-height: 1; text-indent: 0.16em;
+    background: linear-gradient(180deg, #ffffff 0%, #cfd3d9 55%, #8b9099 100%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .mark .o { color: var(--accent); -webkit-text-fill-color: var(--accent); }
+  .rule {
+    width: min(340px, 62vw); height: 1px; margin: 2rem 0 1.9rem;
+    background: linear-gradient(90deg, transparent, rgba(247,147,26,0.55), transparent);
+  }
+  .entry {
+    max-width: 34rem;
+    text-align: left;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  .headword {
+    font-size: clamp(1.35rem, 4.6vw, 1.9rem);
+    font-weight: 700; color: var(--ink);
+    letter-spacing: 0.01em;
+  }
+  .pron {
+    margin-top: 0.5rem;
+    font-size: clamp(0.78rem, 2.4vw, 0.9rem);
+    color: var(--dim);
+    font-style: italic;
+  }
+  .pos { color: var(--accent); font-style: italic; }
+  .defs {
+    margin-top: 1.1rem;
+    padding-left: 1.4rem;
+    color: var(--dim);
+    font-size: clamp(0.9rem, 2.7vw, 1.02rem);
+    line-height: 1.8;
+  }
+  .defs li { margin-bottom: 0.55rem; }
+  .defs li::marker { color: var(--accent); }
+  .defs strong { color: var(--ink); font-weight: 600; }
+  .links {
+    margin-top: 2.4rem;
+    display: flex; gap: 1.75rem; flex-wrap: wrap; justify-content: center;
+  }
+  .links a {
+    color: var(--dim); text-decoration: none;
+    font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase;
+    padding-bottom: 3px; border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+  .links a:hover { color: var(--accent); border-bottom-color: rgba(247,147,26,0.5); }
+  footer {
+    position: relative; z-index: 1;
+    padding: 0 1.5rem 2rem;
+    text-align: center;
+    font-size: 0.66rem; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--faint);
+  }
+  @media (prefers-reduced-motion: reduce) { .grid { display: none; } }
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="grid" aria-hidden="true"></div>
+<main>
+  <h1 class="mark">AZH<span class="o">O</span>DL</h1>
+  <div class="rule" aria-hidden="true"></div>
+  <section class="entry">
+    <div class="headword">hold on for dear life</div>
+    <div class="pron">/ˌhoʊld ɒn fər dɪr laɪf/ <span class="pos">phrase</span></div>
+    <ol class="defs">
+      <li>To grip something with all your strength and refuse to let go.</li>
+      <li>To <strong>hold</strong> through volatility, doubt, and time — without flinching.</li>
+    </ol>
+  </section>
+  <nav class="links">
+    <a href="mailto:hello@azhodl.com">Contact</a>
+    <a href="https://x.com/azhodl" rel="noopener">X</a>
+  </nav>
+</main>
+<footer>Arizona · Bitcoin · Hold</footer>
+</body>
+</html>
